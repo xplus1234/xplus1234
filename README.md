@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @xplus1234
+- 👋 Hi, I’m Raunak Chuahan
 - 👀 I’m interested in ...
 - 🌱 I’m currently learning ...
 - 💞️ I’m looking to collaborate on ...
@@ -7,6 +7,6 @@
 - ⚡ Fun fact: ...
 
 <!---
-xplus1234/xplus1234 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Raunak Chauhan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
